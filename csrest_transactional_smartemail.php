@@ -131,7 +131,7 @@ if (!class_exists('CS_REST_Transactional_SmartEmail')) {
          *         )
          * @param boolean $add_to_list optional. Whether to add all recipients to the list specified for the smart email
          * @access public
-         * @return CS_REST_Wrapper_Result A successful response will be the include the details of the action, including a Message ID.
+         * @return CS_REST_Wrapper_Result A successful response will include the details of the action, including a Message ID.
          *      array(
          *          array(
          *              "MessageID" => string
@@ -149,7 +149,7 @@ if (!class_exists('CS_REST_Transactional_SmartEmail')) {
         }
 
         /**
-         * Gets the details of Smart Email
+         * Gets the details of a Smart Email
          * @access public
          * @return CS_REST_Wrapper_Result A successful response will be an array of the form
          *     array(
@@ -158,7 +158,7 @@ if (!class_exists('CS_REST_Transactional_SmartEmail')) {
          *        "CreatedAt" => string
          *        "Status" => string
          *        "Properties" => array (
-         *            "From" =. string
+         *            "From" => string
          *            "ReplyTo" => string
          *            "Subject" => string
          *            "Content": array(

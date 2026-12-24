@@ -10,7 +10,7 @@ if (!class_exists('CS_REST_Events')) {
     class CS_REST_Events extends CS_REST_Wrapper_Base {
 
         /**
-         * The base route of the clients resource.
+         * The base route of the events resource.
          * @var string
          * @access private
          */

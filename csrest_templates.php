@@ -11,7 +11,7 @@ if (!class_exists('CS_REST_Templates')) {
     class CS_REST_Templates extends CS_REST_Wrapper_Base {
 
         /**
-         * The base route of the lists resource.
+         * The base route of the templates resource.
          * @var string
          * @access private
          */
@@ -19,7 +19,7 @@ if (!class_exists('CS_REST_Templates')) {
 
         /**
          * Constructor.
-         * @param $list_id string The template id to access (Ignored for create requests)
+         * @param $template_id string The template id to access (Ignored for create requests)
          * @param $auth_details array Authentication details to use for API calls.
          *        This array must take one of the following forms:
          *        If using OAuth to authenticate:

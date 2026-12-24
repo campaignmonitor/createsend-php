@@ -27,7 +27,7 @@ if (!class_exists('CS_REST_BaseSerialiser')) {
         function check_encoding($data) {
 
             foreach($data as $k => $v) {
-                // If the element is a sub-array then recusively encode the array
+                // If the element is a sub-array then recursively encode the array
                 if(is_array($v)) {
                     $data[$k] = $this->check_encoding($v);
                 // Otherwise if the element is a string then we need to check the encoding

@@ -12,7 +12,7 @@ if (!class_exists('CS_REST_Segments')) {
     class CS_REST_Segments extends CS_REST_Wrapper_Base {
 
         /**
-         * The base route of the lists resource.
+         * The base route of the segments resource.
          * @var string
          * @access private
          */
