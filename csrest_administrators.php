@@ -12,7 +12,7 @@ if (!class_exists('CS_REST_Administrators')) {
     class CS_REST_Administrators extends CS_REST_Wrapper_Base {
 
         /**
-         * The base route of the people resource.
+         * The base route of the administrators resource.
          * @var string
          * @access private
          */

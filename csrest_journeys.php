@@ -13,7 +13,7 @@ if (!class_exists('CS_REST_Journeys')) {
     class CS_REST_Journeys extends CS_REST_Wrapper_Base {
 
     	 /**
-         * The base route of the lists resource.
+         * The base route of the journeys resource.
          * @var string
          * @access private
          */
@@ -56,8 +56,8 @@ if (!class_exists('CS_REST_Journeys')) {
 
 
         /**
-         * Change the email id used for calls after construction
-         * @param $email_id
+         * Change the journey id used for calls after construction
+         * @param $journey_id
          * @access public
          */
         function set_journey_id($journey_id) {

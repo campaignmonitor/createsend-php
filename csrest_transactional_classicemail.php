@@ -88,15 +88,15 @@ if (!class_exists('CS_REST_Transactional_ClassicEmail')) {
          * @param string $group Optional. Name to group emails by for reporting
          *    For example "Password reset", "Order confirmation"
          * @param array $options optional. Advanced options for sending this email (optional)
-         *      This should be an array, each property is optionals
+         *      This should be an array, each property is optional
          *          array(
          *            TrackOpens  => whether to track opens, defaults to true
          *            TrackClicks => whether to track clicks, defaults to true
          *            InlineCSS   => whether inline CSS, defaults to true
-         *            AddRecipientsToListID => ID of a list to add all recipeints to
+         *            AddRecipientsToListID => ID of a list to add all recipients to
          *          )
          * @access public
-         * @return CS_REST_Wrapper_Result A successful response will be the include the details of the action, including a Message ID.
+         * @return CS_REST_Wrapper_Result A successful response will include the details of the action, including a Message ID.
          *      array(
          *          array(
          *              "MessageID" => string

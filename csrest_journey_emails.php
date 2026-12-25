@@ -13,7 +13,7 @@ if (!class_exists('CS_REST_JourneyEmails')) {
     class CS_REST_JourneyEmails extends CS_REST_Wrapper_Base {
 
     	 /**
-         * The base route of the lists resource.
+         * The base route of the journey emails resource.
          * @var string
          * @access private
          */
@@ -21,7 +21,7 @@ if (!class_exists('CS_REST_JourneyEmails')) {
 
         /**
          * Constructor.
-         * @param $journey_id string The journey id to access
+         * @param $email_id string The email id to access
          * @param $auth_details array Authentication details to use for API calls.
          *        This array must take one of the following forms:
          *        If using OAuth to authenticate:
